@@ -1,0 +1,12 @@
+{
+    "scripts": {
+        "dev": "concurrently \"npm run dev --prefix server\" \"npm start --prefix client\""
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.19"
+    },
+    "dependencies": {
+        "@apollo/server": "^5.4.0",
+        "graphql": "^16.12.0"
+    }
+}
